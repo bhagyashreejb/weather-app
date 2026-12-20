@@ -6,7 +6,7 @@ A single-page, CRED-styled weather lookup. Type a city (or tap one of ten popula
 cities) and get current conditions on a dark "credit card" with a plain-language
 weather mood — no forecast, no radar, no ads.
 
-**Live:** https://skycred-weather.vercel.app
+**Live:** https://skycred-weather-one.vercel.app
 
 ---
 
